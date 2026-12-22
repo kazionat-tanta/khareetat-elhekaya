@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>خريطة الحكاية — أحمد سلامه</title>
+<meta name="description" content="كل حلقات خريطة الحكاية في مكان واحد: خرائط وحكايات من مصر والمنطقة.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="خريطة الحكاية — أحمد سلامه">
+<meta property="og:description" content="كل الحلقات على صفحة واحدة">
+<meta property="og:url" content="https://kazionat-tanta.github.io/khareetat-elhekaya/">
+<meta property="og:image" content="https://kazionat-tanta.github.io/khareetat-elhekaya/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4e7c9">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23f4e7c9'/><circle cx='16' cy='14' r='5' fill='%23c4342b'/><rect x='15' y='16' width='2' height='9' fill='%23b08733'/></svg>">
+<style>
+@font-face{font-family:"Aref Ruqaa"; src:url(media/aref.ttf) format("truetype");
+  font-weight:700; font-style:normal; font-display:swap}
+:root{
+  --parch:#f4e7c9; --parch2:#ecd9b4; --ink:#3a2a16; --ink2:#6b5330; --ink3:#8a6f45;
+  --gold:#b08733; --gold2:#c9a227; --line:rgba(120,90,40,.28); --card:#fbf3df;
+  --wa:#1f9d55; --green:#1f5c46;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  font-family:"Noto Naskh Arabic","Segoe UI",Tahoma,"Droid Arabic Naskh",system-ui,sans-serif;
+  color:var(--ink); line-height:1.6; -webkit-text-size-adjust:100%;
+  background:
+    radial-gradient(900px 460px at 50% -8%, #fdf6e6 0%, rgba(253,246,230,0) 62%),
+    radial-gradient(760px 420px at 100% 104%, #e2cd9b 0%, rgba(226,205,155,0) 58%),
+    linear-gradient(var(--parch), var(--parch2));
+  background-attachment:fixed;
+}
+body:before{
+  content:""; position:fixed; inset:0; pointer-events:none; opacity:.5; z-index:0;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/><feColorMatrix type='saturate' values='0'/></filter><rect width='180' height='180' filter='url(%23n)' opacity='.055'/></svg>");
+}
+.wrap{position:relative; z-index:1; max-width:560px; margin:0 auto; padding:22px 16px 40px}
+header{text-align:center; padding:14px 0 6px}
+.chip{display:inline-block; font-size:13px; letter-spacing:.5px; color:var(--ink2);
+  border:1px solid var(--gold); border-radius:999px; padding:2px 14px; background:rgba(255,250,238,.6)}
+h1{font-family:"Aref Ruqaa","Noto Naskh Arabic",serif; font-size:44px; line-height:1.25;
+  margin:10px 0 2px; font-weight:700; color:var(--ink)}
+.sig{display:flex; align-items:center; justify-content:center; gap:10px; color:var(--ink2);
+  font-size:17px; margin:2px 0 12px}
+.sig:before,.sig:after{content:""; height:1px; width:54px; background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.sub{color:var(--ink3); font-size:14px; margin:0 0 14px}
+.jump{display:flex; gap:8px; justify-content:center; flex-wrap:wrap; margin:0 0 14px}
+.jump a{font-size:13.5px; color:var(--ink2); text-decoration:none; border-bottom:1px solid var(--gold);
+  padding:2px 2px 3px}
+.sharebar{display:flex; gap:8px; justify-content:center; flex-wrap:wrap; margin:0 0 22px}
+.btn{display:inline-flex; align-items:center; justify-content:center; gap:6px;
+  font-family:inherit; font-size:14px; padding:9px 14px; border-radius:10px; cursor:pointer;
+  text-decoration:none; border:1px solid var(--line); background:rgba(255,252,244,.75);
+  color:var(--ink); -webkit-tap-highlight-color:transparent; transition:transform .08s,background .15s}
+.btn:active{transform:scale(.97)}
+.btn.wa{background:var(--wa); border-color:#177a42; color:#fff; font-weight:700}
+.btn.gold{background:linear-gradient(#c9a227,#b08733); border-color:#8d6b26; color:#fff8e6; font-weight:700}
+.sec{font-family:"Aref Ruqaa","Noto Naskh Arabic",serif; font-size:30px; margin:26px 0 0;
+  text-align:center; color:var(--ink)}
+.secsub{text-align:center; color:var(--ink3); font-size:13.5px; margin:2px 0 16px}
+.secrule{height:2px; margin:8px auto 0; width:120px;
+  background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.card{background:linear-gradient(180deg,var(--card),#f6ecd4); border:1px solid var(--line);
+  border-radius:16px; padding:14px 14px 12px; margin:0 0 20px;
+  box-shadow:0 1px 0 #fff9ec inset, 0 6px 18px rgba(94,70,30,.13)}
+.card-top{display:flex; align-items:center; gap:11px; margin:0 2px 10px}
+.num{flex:0 0 auto; width:44px; height:44px; border-radius:50%; display:grid; place-items:center;
+  font-family:"Noto Naskh Arabic",system-ui,sans-serif; font-weight:700; font-size:20px; color:#fff8e6;
+  background:radial-gradient(circle at 35% 30%,#d8b552,#a9781f); border:1px solid #8d6b26;
+  box-shadow:0 2px 5px rgba(90,66,26,.28)}
+.num.g{background:radial-gradient(circle at 35% 30%,#2f7a5e,#134332); border-color:#0d2f23}
+.card h2{margin:0; font-family:"Aref Ruqaa","Noto Naskh Arabic",serif; font-size:23px; line-height:1.3}
+.card h2.sm{font-family:"Noto Naskh Arabic",system-ui,sans-serif; font-size:18px; font-weight:700; line-height:1.45}
+.fact{margin:1px 0 0; font-size:14px; color:var(--ink2)}
+video{display:block; width:100%; height:auto; aspect-ratio:9/16; background:#2a2118;
+  border-radius:12px; border:1px solid rgba(90,66,26,.35); box-shadow:0 3px 10px rgba(80,58,24,.22)}
+.row{display:flex; gap:8px; flex-wrap:wrap; margin:11px 0 0}
+.row .btn{flex:1 1 auto; min-width:104px; font-size:13.5px; padding:10px 8px}
+.row .dl{flex:1 1 100%; color:var(--ink2); background:rgba(255,252,244,.5)}
+footer{text-align:center; color:var(--ink3); font-size:13px; padding:6px 0 0; line-height:1.9}
+footer .name{font-family:"Aref Ruqaa",serif; font-size:19px; color:var(--ink2); display:block; margin-top:4px}
+@media (min-width:520px){ h1{font-size:52px} }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <span class="chip">سلسلة</span>
+    <h1>خريطة الحكاية</h1>
+    <div class="sig">أحمد سلامه</div>
+    <p class="sub">12 حلقة · فيديو قصير على خريطة · كل حلقات السلسلة في مكان واحد</p>
+
+    <div class="sharebar">
+      <a class="btn wa" href="https://wa.me/?text=%D8%AE%D8%B1%D9%8A%D8%B7%D8%A9%20%D8%A7%D9%84%D8%AD%D9%83%D8%A7%D9%8A%D8%A9%20%C2%B7%20%D8%A3%D8%AD%D9%85%D8%AF%20%D8%B3%D9%84%D8%A7%D9%85%D9%87%0Ahttps%3A%2F%2Fkhareetat-elhekaya.surge.sh%2F" target="_blank" rel="noopener">شير الصفحة على واتساب</a>
+      <button class="btn gold copy" type="button" data-copy="https://kazionat-tanta.github.io/khareetat-elhekaya/">انسخ لينك الصفحة</button>
+    </div>
+  </header>
+
+
+  <article class="card" id="ep01">
+    <div class="card-top">
+      <span class="num" aria-hidden="true">1</span>
+      <div>
+        <h2 class="">أوغاريت</h2>
+        <p class="fact">ساحل سوريا · 30 علامة بتكتب الأصوات · 1:36</p>
+      </div>
+    </div>
+    <video controls playsinline webkit-playsinline preload="metadata"
+      poster="media/ep01.jpg" width="1080" height="1920" src="https://khareetat-elhekaya.surge.sh/media/ep01.mp4"
+      title="أوغاريت"></video>
+    <div class="row">
+      <a class="btn wa" href="https://wa.me/?text=%D8%AE%D8%B1%D9%8A%D8%B7%D8%A9%20%D8%A7%D9%84%D8%AD%D9%83%D8%A7%D9%8A%D8%A9%20%C2%B7%20%D8%A3%D9%88%D8%BA%D8%A7%D8%B1%D9%8A%D8%AA%20%28%D8%AD%D9%84%D9%82%D8%A9%201%29%0Ahttps%3A%2F%2Fkhareetat-elhekaya.surge.sh%2F%23ep01" target="_blank" rel="noopener">شير على واتساب</a>
+      <button class="btn copy" type="button" data-copy="https://kazionat-tanta.github.io/khareetat-elhekaya/#ep01">انسخ اللينك</button>
+      <a class="btn dl" href="https://khareetat-elhekaya.surge.sh/media/ep01.mp4" download="ep01.mp4">تحميل · 10,9 ميجا</a>
+    </div>
+  </article>
+
+  <article class="card" id="ep02">
+    <div class="card-top">
+      <span class="num" aria-hidden="true">2</span>
+      <div>
+        <h2 class="">البتراء</h2>
+        <p class="fact">جنوب الأردن · مدينة محفورة في الصخر · 1:22</p>
+      </div>
+    </div>
+    <video controls playsinline webkit-playsinline preload="metadata"
+      poster="media/ep02.jpg" width="1080" height="1920" src="https://khareetat-elhekaya.surge.sh/media/ep02.mp4"
+      title="البتراء"></video>
+    <div class="row">
+      <a class="btn wa" href="https://wa.me/?text=%D8%AE%D8%B1%D9%8A%D8%B7%D8%A9%20%D8%A7%D9%84%D8%AD%D9%83%D8%A7%D9%8A%D8%A9%20%C2%B7%20%D8%A7%D9%84%D8%A8%D8%AA%D8%B1%D8%A7%D8%A1%20%28%D8%AD%D9%84%D9%82%D8%A9%202%29%0Ahttps%3A%2F%2Fkhareetat-elhekaya.surge.sh%2F%23ep02" target="_blank" rel="noopener">شير على واتساب</a>
+      <button class="btn copy" type="button" data-copy="https://kazionat-tanta.github.io/khareetat-elhekaya/#ep02">انسخ اللينك</button>
+      <a class="btn dl" href="https://khareetat-elhekaya.surge.sh/media/ep02.mp4" download="ep02.mp4">تحميل · 6,1 ميجا</a>
+    </div>
+  </article>
+
+  <article class="card" id="ep04">
+    <div class="card-top">
+      <span class="num" aria-hidden="true">4</span>
+      <div>
+        <h2 class="">قناة السويس</h2>
+        <p class="fact">1869 · افتتاح القناة · 1:24</p>
+      </div>
+    </div>
+    <video controls playsinline webkit-playsinline preload="metadata"
+      poster="media/ep04.jpg" width="1080" height="1920" src="https://khareetat-elhekaya.surge.sh/media/ep04.mp4"
+      title="قناة السويس"></video>
+    <div class="row">
+      <a class="btn wa" href="https://wa.me/?text=%D8%AE%D8%B1%D9%8A%D8%B7%D8%A9%20%D8%A7%D9%84%D8%AD%D9%83%D8%A7%D9%8A%D8%A9%20%C2%B7%20%D9%82%D9%86%D8%A7%D8%A9%20%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3%20%28%D8%AD%D9%84%D9%82%D8%A9%204%29%0Ahttps%3A%2F%2Fkhareetat-elhekaya.surge.sh%2F%23ep04" target="_blank" rel="noopener">شير على واتساب</a>
+      <button class="btn copy" type="button" data-copy="https://kazionat-tanta.github.io/khareetat-elhekaya/#ep04">انسخ اللينك</button>
+      <a class="btn dl" href="https://khareetat-elhekaya.surge.sh/media/ep04.mp4" download="ep04.mp4">تحميل · 5,7 ميجا</a>
+    </div>
+  </article>
+
+  <article class="card" id="ep05">
+    <div class="card-top">
+      <span class="num" aria-hidden="true">5</span>
+      <div>
+        <h2 class="">سيوة</h2>
+        <p class="fact">19 متر تحت مستوى البحر · 1:23</p>
+      </div>
+    </div>
+    <video controls playsinline webkit-playsinline preload="metadata"
+      poster="media/ep05.jpg" width="1080" height="1920" src="https://khareetat-elhekaya.surge.sh/media/ep05.mp4"
+      title="سيوة"></video>
+    <div class="row">
+      <a class="btn wa" href="https://wa.me/?text=%D8%AE%D8%B1%D9%8A%D8%B7%D8%A9%20%D8%A7%D9%84%D8%AD%D9%83%D8%A7%D9%8A%D8%A9%20%C2%B7%20%D8%B3%D9%8A%D9%88%D8%A9%20%28%D8%AD%D9%84%D9%82%D8%A9%205%29%0Ahttps%3A%2F%2Fkhareetat-elhekaya.surge.sh%2F%23ep05" target="_blank" rel="noopener">شير على واتساب</a>
+      <button class="btn copy" type="button" data-copy="https://kazionat-tanta.github.io/khareetat-elhekaya/#ep05">انسخ اللينك</button>
+      <a class="btn dl" href="https://khareetat-elhekaya.surge.sh/media/ep05.mp4" download="ep05.mp4">تحميل · 5,6 ميجا</a>
+    </div>
+  </article>
+
+  <article class="card" id="ep06">
+    <div class="card-top">
+      <span class="num" aria-hidden="true">6</span>
+      <div>
+        <h2 class="">الفيوم</h2>
+        <p class="fact">من بحر تيثس لبحيرة قارون · 1:27</p>
+      </div>
+    </div>
+    <video controls playsinline webkit-playsinline preload="metadata"
+      poster="media/ep06.jpg" width="1080" height="1920" src="https://khareetat-elhekaya.surge.sh/media/ep06.mp4"
+      title="الفيوم"></video>
+    <div class="row">
+      <a class="btn wa" href="https://wa.me/?text=%D8%AE%D8%B1%D9%8A%D8%B7%D8%A9%20%D8%A7%D9%84%D8%AD%D9%83%D8%A7%D9%8A%D8%A9%20%C2%B7%20%D8%A7%D9%84%D9%81%D9%8A%D9%88%D9%85%20%28%D8%AD%D9%84%D9%82%D8%A9%206%29%0Ahttps%3A%2F%2Fkhareetat-elhekaya.surge.sh%2F%23ep06" target="_blank" rel="noopener">شير على واتساب</a>
+      <button class="btn copy" type="button" data-copy="https://kazionat-tanta.github.io/khareetat-elhekaya/#ep06">انسخ اللينك</button>
+      <a class="btn dl" href="https://khareetat-elhekaya.surge.sh/media/ep06.mp4" download="ep06.mp4">تحميل · 5,0 ميجا</a>
+    </div>
+  </article>
+
+  <article class="card" id="ep07">
+    <div class="card-top">
+      <span class="num" aria-hidden="true">7</span>
+      <div>
+        <h2 class="">رشيد</h2>
+        <p class="fact">1799 · الحجر اتلقي · 1:29</p>
+      </div>
+    </div>
+    <video controls playsinline webkit-playsinline preload="metadata"
+      poster="media/ep07.jpg" width="1080" height="1920" src="https://khareetat-elhekaya.surge.sh/media/ep07.mp4"
+      title="رشيد"></video>
+    <div class="row">
+      <a class="btn wa" href="https://wa.me/?text=%D8%AE%D8%B1%D9%8A%D8%B7%D8%A9%20%D8%A7%D9%84%D8%AD%D9%83%D8%A7%D9%8A%D8%A9%20%C2%B7%20%D8%B1%D8%B4%D9%8A%D8%AF%20%28%D8%AD%D9%84%D9%82%D8%A9%207%29%0Ahttps%3A%2F%2Fkhareetat-elhekaya.surge.sh%2F%23ep07" target="_blank" rel="noopener">شير على واتساب</a>
+      <button class="btn copy" type="button" data-copy="https://kazionat-tanta.github.io/khareetat-elhekaya/#ep07">انسخ اللينك</button>
+      <a class="btn dl" href="https://khareetat-elhekaya.surge.sh/media/ep07.mp4" download="ep07.mp4">تحميل · 5,8 ميجا</a>
+    </div>
+  </article>
+
+  <article class="card" id="ep08">
+    <div class="card-top">
+      <span class="num" aria-hidden="true">8</span>
+      <div>
+        <h2 class="">أسوان</h2>
+        <p class="fact">42 متر · مسلة ما اكتملتش · 1:28</p>
+      </div>
+    </div>
+    <video controls playsinline webkit-playsinline preload="metadata"
+      poster="media/ep08.jpg" width="1080" height="1920" src="https://khareetat-elhekaya.surge.sh/media/ep08.mp4"
+      title="أسوان"></video>
+    <div class="row">
+      <a class="btn wa" href="https://wa.me/?text=%D8%AE%D8%B1%D9%8A%D8%B7%D8%A9%20%D8%A7%D9%84%D8%AD%D9%83%D8%A7%D9%8A%D8%A9%20%C2%B7%20%D8%A3%D8%B3%D9%88%D8%A7%D9%86%20%28%D8%AD%D9%84%D9%82%D8%A9%208%29%0Ahttps%3A%2F%2Fkhareetat-elhekaya.surge.sh%2F%23ep08" target="_blank" rel="noopener">شير على واتساب</a>
+      <button class="btn copy" type="button" data-copy="https://kazionat-tanta.github.io/khareetat-elhekaya/#ep08">انسخ اللينك</button>
+      <a class="btn dl" href="https://khareetat-elhekaya.surge.sh/media/ep08.mp4" download="ep08.mp4">تحميل · 5,9 ميجا</a>
+    </div>
+  </article>
+
+  <article class="card" id="ep09">
+    <div class="card-top">
+      <span class="num" aria-hidden="true">9</span>
+      <div>
+        <h2 class="">الإسكندرية</h2>
+        <p class="fact">من راقودة لمدينة · والقلعة على الفنار · 1:20</p>
+      </div>
+    </div>
+    <video controls playsinline webkit-playsinline preload="metadata"
+      poster="media/ep09.jpg" width="1080" height="1920" src="https://khareetat-elhekaya.surge.sh/media/ep09.mp4"
+      title="الإسكندرية"></video>
+    <div class="row">
+      <a class="btn wa" href="https://wa.me/?text=%D8%AE%D8%B1%D9%8A%D8%B7%D8%A9%20%D8%A7%D9%84%D8%AD%D9%83%D8%A7%D9%8A%D8%A9%20%C2%B7%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%20%28%D8%AD%D9%84%D9%82%D8%A9%209%29%0Ahttps%3A%2F%2Fkhareetat-elhekaya.surge.sh%2F%23ep09" target="_blank" rel="noopener">شير على واتساب</a>
+      <button class="btn copy" type="button" data-copy="https://kazionat-tanta.github.io/khareetat-elhekaya/#ep09">انسخ اللينك</button>
+      <a class="btn dl" href="https://khareetat-elhekaya.surge.sh/media/ep09.mp4" download="ep09.mp4">تحميل · 4,9 ميجا</a>
+    </div>
+  </article>
+
+  <article class="card" id="ep10">
+    <div class="card-top">
+      <span class="num" aria-hidden="true">10</span>
+      <div>
+        <h2 class="">سرابيط الخادم</h2>
+        <p class="fact">12 نقش بأول حروف · 1:21</p>
+      </div>
+    </div>
+    <video controls playsinline webkit-playsinline preload="metadata"
+      poster="media/ep10.jpg" width="1080" height="1920" src="https://khareetat-elhekaya.surge.sh/media/ep10.mp4"
+      title="سرابيط الخادم"></video>
+    <div class="row">
+      <a class="btn wa" href="https://wa.me/?text=%D8%AE%D8%B1%D9%8A%D8%B7%D8%A9%20%D8%A7%D9%84%D8%AD%D9%83%D8%A7%D9%8A%D8%A9%20%C2%B7%20%D8%B3%D8%B1%D8%A7%D8%A8%D9%8A%D8%B7%20%D8%A7%D9%84%D8%AE%D8%A7%D8%AF%D9%85%20%28%D8%AD%D9%84%D9%82%D8%A9%2010%29%0Ahttps%3A%2F%2Fkhareetat-elhekaya.surge.sh%2F%23ep10" target="_blank" rel="noopener">شير على واتساب</a>
+      <button class="btn copy" type="button" data-copy="https://kazionat-tanta.github.io/khareetat-elhekaya/#ep10">انسخ اللينك</button>
+      <a class="btn dl" href="https://khareetat-elhekaya.surge.sh/media/ep10.mp4" download="ep10.mp4">تحميل · 6,1 ميجا</a>
+    </div>
+  </article>
+
+  <article class="card" id="ep11">
+    <div class="card-top">
+      <span class="num" aria-hidden="true">11</span>
+      <div>
+        <h2 class="">الواحات البحرية</h2>
+        <p class="fact">250 موميا بقناع دهب · 1:24</p>
+      </div>
+    </div>
+    <video controls playsinline webkit-playsinline preload="metadata"
+      poster="media/ep11.jpg" width="1080" height="1920" src="https://khareetat-elhekaya.surge.sh/media/ep11.mp4"
+      title="الواحات البحرية"></video>
+    <div class="row">
+      <a class="btn wa" href="https://wa.me/?text=%D8%AE%D8%B1%D9%8A%D8%B7%D8%A9%20%D8%A7%D9%84%D8%AD%D9%83%D8%A7%D9%8A%D8%A9%20%C2%B7%20%D8%A7%D9%84%D9%88%D8%A7%D8%AD%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9%20%28%D8%AD%D9%84%D9%82%D8%A9%2011%29%0Ahttps%3A%2F%2Fkhareetat-elhekaya.surge.sh%2F%23ep11" target="_blank" rel="noopener">شير على واتساب</a>
+      <button class="btn copy" type="button" data-copy="https://kazionat-tanta.github.io/khareetat-elhekaya/#ep11">انسخ اللينك</button>
+      <a class="btn dl" href="https://khareetat-elhekaya.surge.sh/media/ep11.mp4" download="ep11.mp4">تحميل · 6,9 ميجا</a>
+    </div>
+  </article>
+
+  <article class="card" id="ep12">
+    <div class="card-top">
+      <span class="num" aria-hidden="true">12</span>
+      <div>
+        <h2 class="">تل العمارنة</h2>
+        <p class="fact">من عاصمة لتل · والرسايل مدفونة في الطين · 1:29</p>
+      </div>
+    </div>
+    <video controls playsinline webkit-playsinline preload="metadata"
+      poster="media/ep12.jpg" width="1080" height="1920" src="https://khareetat-elhekaya.surge.sh/media/ep12.mp4"
+      title="تل العمارنة"></video>
+    <div class="row">
+      <a class="btn wa" href="https://wa.me/?text=%D8%AE%D8%B1%D9%8A%D8%B7%D8%A9%20%D8%A7%D9%84%D8%AD%D9%83%D8%A7%D9%8A%D8%A9%20%C2%B7%20%D8%AA%D9%84%20%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D9%86%D8%A9%20%28%D8%AD%D9%84%D9%82%D8%A9%2012%29%0Ahttps%3A%2F%2Fkhareetat-elhekaya.surge.sh%2F%23ep12" target="_blank" rel="noopener">شير على واتساب</a>
+      <button class="btn copy" type="button" data-copy="https://kazionat-tanta.github.io/khareetat-elhekaya/#ep12">انسخ اللينك</button>
+      <a class="btn dl" href="https://khareetat-elhekaya.surge.sh/media/ep12.mp4" download="ep12.mp4">تحميل · 6,8 ميجا</a>
+    </div>
+  </article>
+
+  <article class="card" id="ep13">
+    <div class="card-top">
+      <span class="num" aria-hidden="true">13</span>
+      <div>
+        <h2 class="">أبو سمبل</h2>
+        <p class="fact">1968 · المعبد اتنقل · 1:18</p>
+      </div>
+    </div>
+    <video controls playsinline webkit-playsinline preload="metadata"
+      poster="media/ep13.jpg" width="1080" height="1920" src="https://khareetat-elhekaya.surge.sh/media/ep13.mp4"
+      title="أبو سمبل"></video>
+    <div class="row">
+      <a class="btn wa" href="https://wa.me/?text=%D8%AE%D8%B1%D9%8A%D8%B7%D8%A9%20%D8%A7%D9%84%D8%AD%D9%83%D8%A7%D9%8A%D8%A9%20%C2%B7%20%D8%A3%D8%A8%D9%88%20%D8%B3%D9%85%D8%A8%D9%84%20%28%D8%AD%D9%84%D9%82%D8%A9%2013%29%0Ahttps%3A%2F%2Fkhareetat-elhekaya.surge.sh%2F%23ep13" target="_blank" rel="noopener">شير على واتساب</a>
+      <button class="btn copy" type="button" data-copy="https://kazionat-tanta.github.io/khareetat-elhekaya/#ep13">انسخ اللينك</button>
+      <a class="btn dl" href="https://khareetat-elhekaya.surge.sh/media/ep13.mp4" download="ep13.mp4">تحميل · 6,2 ميجا</a>
+    </div>
+  </article>
+
+  <footer>
+    كل حلقة بترجع لمصادرها على كارت النهاية جوا الفيديو
+    <span class="name">أحمد سلامه</span>
+  </footer>
+</div>
+<script>
+document.addEventListener('click',function(e){
+  var b=e.target.closest('[data-copy]'); if(!b) return;
+  var t=b.getAttribute('data-copy'), old=b.textContent;
+  function done(){ b.textContent='اتنسخ ✓'; setTimeout(function(){ b.textContent=old; },1600); }
+  function fallback(){
+    var ta=document.createElement('textarea'); ta.value=t; ta.setAttribute('readonly','');
+    ta.style.position='fixed'; ta.style.top='-1000px'; document.body.appendChild(ta);
+    ta.select(); try{ document.execCommand('copy'); done(); }catch(err){}
+    document.body.removeChild(ta);
+  }
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(t).then(done, fallback);
+  } else { fallback(); }
+});
+var vids=[].slice.call(document.querySelectorAll('video'));
+vids.forEach(function(v){ v.addEventListener('play',function(){
+  vids.forEach(function(o){ if(o!==v) o.pause(); });
+}); });
+</script>
+<!--gc-start-->
+<div style="text-align:center;font-size:11.5px;color:inherit;opacity:.55;padding:12px 0 4px"><span id="gc-visits"></span></div>
+<script data-goatcounter="https://ahmedsalama.goatcounter.com/count" data-goatcounter-settings='{"path":"/khareetat"}' async src="//gc.zgo.at/count.js"></script>
+<script>
+(function(){
+  var el=document.getElementById('gc-visits'); if(!el) return;
+  try{
+    fetch('https://ahmedsalama.goatcounter.com/counter/'+encodeURIComponent('/khareetat')+'.json',{cache:'no-store'})
+      .then(function(r){ return r.json(); })
+      .then(function(d){
+        var n = d && (d.count !== undefined ? Number(d.count) : NaN);
+        if (isFinite(n) && n > 0) { try { el.textContent = n.toLocaleString('ar-EG') + ' زيارة'; } catch(e) { el.textContent = n + ' زيارة'; } }
+      })
+      .catch(function(){});
+  }catch(e){}
+})();
+</script>
+<!--gc-end-->
+</body>
+</html>
